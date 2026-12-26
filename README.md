@@ -4,7 +4,7 @@ Web-based PPM (P3 format) image viewer using Rust and WebAssembly. All image pro
 
 **[Live Demo](https://marufhossain14.github.io/ppm-viewer/)**
 
-![PPM Viewer Preview](assets/ppm-preview.png)
+![PPM Viewer Preview](assets/ppm-viewer.png)
 
 ## Why WebAssembly?
 
